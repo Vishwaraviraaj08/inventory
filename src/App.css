@@ -1,0 +1,35 @@
+body {
+  display: flex;
+  min-height: 100vh;
+  overflow-x: hidden; /* Prevent horizontal scroll */
+  background-color: #212529; /* Ensure body background matches theme */
+}
+
+#sidebar {
+  width: 280px;
+  min-height: 100vh;
+  position: fixed;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  z-index: 1000;
+}
+
+#main-content {
+  margin-left: 280px;
+  padding: 20px;
+  width: calc(100% - 280px);
+}
+
+.nav-pills .nav-link.active, .nav-pills .show>.nav-link {
+  background-color: #6610f2; /* A rich purple for active state */
+}
+
+body {
+  display: flex;
+  min-height: 100vh;
+  margin: 0;
+  background-color: #212529; /* full page dark bg */
+  color: white;
+}
+

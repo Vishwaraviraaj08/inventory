@@ -1,0 +1,202 @@
+{
+  "products": [
+    {
+      "id": "97e0",
+      "name": "Keyboard",
+      "category": "Electronics",
+      "supplier": "BBK Electronics",
+      "stock": 20,
+      "msu": 20,
+      "price": 1000
+    },
+    {
+      "id": "a12b",
+      "name": "Mouse",
+      "category": "Electronics",
+      "supplier": "Logitech",
+      "stock": 20,
+      "msu": 30,
+      "price": 500
+    },
+    {
+      "id": "c34d",
+      "name": "Monitor",
+      "category": "Electronics",
+      "supplier": "Dell",
+      "stock": 50,
+      "msu": 10,
+      "price": 120
+    },
+    {
+      "id": "e56f",
+      "name": "Laptop",
+      "category": "Computers",
+      "supplier": "HP",
+      "stock": 25,
+      "msu": 5,
+      "price": 550
+    },
+    {
+      "id": "g78h",
+      "name": "Smartphone",
+      "category": "Mobiles",
+      "supplier": "Samsung",
+      "stock": 15,
+      "msu": 25,
+      "price": 300
+    },
+    {
+      "id": "i90j",
+      "name": "Tablet",
+      "category": "Mobiles",
+      "supplier": "Apple",
+      "stock": 40,
+      "msu": 8,
+      "price": 450
+    },
+    {
+      "id": "k11l",
+      "name": "Headphones",
+      "category": "Accessories",
+      "supplier": "Sony",
+      "stock": 30,
+      "msu": 50,
+      "price": 20
+    },
+    {
+      "id": "m22n",
+      "name": "Printer",
+      "category": "Office",
+      "supplier": "Canon",
+      "stock": 35,
+      "msu": 7,
+      "price": 80
+    },
+    {
+      "id": "q44r",
+      "name": "External Hard Drive",
+      "category": "Storage",
+      "supplier": "Seagate",
+      "stock": 60,
+      "msu": 12,
+      "price": 70
+    }
+  ],
+  "logs": [
+    {
+      "id": "4c7a",
+      "action": "UPDATE",
+      "timestamp": "2025-09-21T04:07:44.889Z",
+      "prevState": {
+        "id": "97e0",
+        "name": "Keyboard",
+        "category": "Electronics",
+        "supplier": "BBK Electronics",
+        "stock": 91,
+        "msu": 20,
+        "price": 1000
+      },
+      "currentState": {
+        "id": "97e0",
+        "name": "Keyboard",
+        "category": "Electronics",
+        "supplier": "BBK Electronics",
+        "stock": 91,
+        "msu": 20,
+        "price": 1000
+      }
+    },
+    {
+      "id": "8210",
+      "action": "UPDATE",
+      "timestamp": "2025-09-21T04:07:53.917Z",
+      "prevState": {
+        "id": "97e0",
+        "name": "Keyboard",
+        "category": "Electronics",
+        "supplier": "BBK Electronics",
+        "stock": 91,
+        "msu": 20,
+        "price": 1000
+      },
+      "currentState": {
+        "id": "97e0",
+        "name": "Keyboard",
+        "category": "Electronics",
+        "supplier": "BBK Electronics",
+        "stock": 101,
+        "msu": 20,
+        "price": 1000
+      }
+    },
+    {
+      "id": "c702",
+      "action": "UPDATE",
+      "timestamp": "2025-09-21T04:08:44.161Z",
+      "prevState": {
+        "id": "97e0",
+        "name": "Keyboard",
+        "category": "Electronics",
+        "supplier": "BBK Electronics",
+        "stock": 101,
+        "msu": 20,
+        "price": 1000
+      },
+      "currentState": {
+        "id": "97e0",
+        "name": "Keyboard",
+        "category": "Electronics",
+        "supplier": "BBK Electronics",
+        "stock": 20,
+        "msu": 20,
+        "price": 1000
+      }
+    },
+    {
+      "id": "0d55",
+      "action": "UPDATE",
+      "timestamp": "2025-09-21T04:08:53.662Z",
+      "prevState": {
+        "id": "97e0",
+        "name": "Keyboard",
+        "category": "Electronics",
+        "supplier": "BBK Electronics",
+        "stock": 1220,
+        "msu": 20,
+        "price": 1000
+      },
+      "currentState": {
+        "id": "97e0",
+        "name": "Keyboard",
+        "category": "Electronics",
+        "supplier": "BBK Electronics",
+        "stock": 12200,
+        "msu": 20,
+        "price": 1000
+      }
+    },
+    {
+      "id": "9c1d",
+      "action": "UPDATE",
+      "timestamp": "2025-09-21T04:09:29.446Z",
+      "prevState": {
+        "id": "97e0",
+        "name": "Keyboard",
+        "category": "Electronics",
+        "supplier": "BBK Electronics",
+        "stock": 12200,
+        "msu": 20,
+        "price": 1000
+      },
+      "currentState": {
+        "id": "97e0",
+        "name": "Keyboard",
+        "category": "Electronics",
+        "supplier": "BBK Electronics",
+        "stock": 200,
+        "msu": 20,
+        "price": 1000
+      }
+    }
+  ]
+}
